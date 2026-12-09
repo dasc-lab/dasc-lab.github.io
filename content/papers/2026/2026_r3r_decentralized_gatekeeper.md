@@ -3,7 +3,7 @@ layout: papers
 # specify the title of the paper
 title:  "R3R: Decentralized Multi-Agent Collision Avoidance with Infinite-Horizon Safety"
 # specify the date it was published
-date: 2026-01-21
+date: 2026-05-26
 # list the authors. if a "/people/id" page exists for the person, it will be linked. If not, the author's name is printed exactly as you typed it.
 authors:
     - marshallvielmetti
@@ -15,8 +15,10 @@ image: /images/2026_r3r_decentralized.png
 venue: "IEEE ACC 2026"
 # funding project (matches `key` in /content/projects/)
 funding: CAAMS
+# link to project page (optional)
+projectpage: https://tmvlab.com/publications/r3r/
 # link to publisher site (optional)
-link: 
+link: https://ieeexplore.ieee.org/document/11615773
 # link to arxiv (optional)
 arxiv: https://arxiv.org/abs/2510.06436
 # link to github (optional)
