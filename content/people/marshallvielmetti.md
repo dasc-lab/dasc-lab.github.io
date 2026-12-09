@@ -7,9 +7,11 @@ image: "/images/marshallvielmetti.jpg"
 # start year, used for sorting
 year: 2026
 # link to personal website (optional)
-link: "https://linkedin.com/in/marshall-vielmetti"
+link: "https://tmvlab.com/"
 # email id (optional)
 # put mailto: before your email
 # Example: 
 mail: mailto:mvielmet@umich.edu
 ---
+
+[LinkedIn](https://linkedin.com/in/marshall-vielmetti)

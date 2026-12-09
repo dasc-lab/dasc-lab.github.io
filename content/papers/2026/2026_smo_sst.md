@@ -14,11 +14,11 @@ image: /images/smo_sst.gif
 # specify the conference or journal that it was published in
 venue: "IEEE CDC 2026"
 # link to project page (optional)
-projectpage:
+projectpage: https://tmvlab.com/publications/stochastic-multi-objective-planning/
 # link to publisher site (optional)
 link:
 # link to arxiv (optional)
-arxiv: "https://arxiv.org/pdf/2607.19284"
+arxiv: "https://arxiv.org/abs/2607.19284"
 # link to github (optional)
 code: "https://github.com/MarshallVielmetti/Multi_Objective_Planning_Stochastic_Environments"
 # link to video (optional)
