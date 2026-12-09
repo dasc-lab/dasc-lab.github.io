@@ -28,11 +28,6 @@ video:
 # link to pdf (optional)
 pdf: https://arxiv.org/pdf/2611.13382
 # abstract
-abstract: >-
-  Multi-robot task allocation often requires solving NP-hard combinatorial optimization problems within seconds.
-  Model-Based Diffusion can solve continuous optimization problems without training, while existing diffusion-based combinatorial solvers rely on offline training.
-  Discrete Model-Based Diffusion extends the training-free approach to discrete variables by using Monte Carlo samples to approximate categorical transitions during denoising.
-  We derive a finite-step lower bound on the probability of finding a global minimizer and show that it approaches one as the number of denoising steps grows.
-  In experiments on integer programs and heterogeneous multi-robot coalition formation and scheduling, the method improves on sampling-based baselines in nearly all settings and achieves solution quality comparable to mixed-integer programming and reinforcement learning at lower computational cost.
+abstract: "Many robotic decision-making problems can be naturally formulated as combinatorial optimization problems. One prominent example is heterogeneous multi-robot coalition formation and scheduling, which is NP-hard in general but must often be solved within seconds to respond to changing conditions. Denoising diffusion-based methods have recently emerged as powerful tools for combinatorial optimization. However, existing methods rely on offline training, which may limit their adaptability to changing environments, especially those not encountered during training. To this end, we propose Discrete Model-Based Diffusion (Discrete MBD), a training-free SBO method that directly optimizes discrete variables by approximating categorical reverse transition distributions through Monte Carlo sampling. We establish a finite-step lower bound on the probability of finding a global minimizer and show that this bound converges to one as the number of denoising steps increases. Extensive experiments on generic integer programs and heterogeneous multi-robot coalition formation and scheduling problems demonstrate that Discrete MBD outperforms SBO baselines in nearly all settings while achieving solution quality competitive with that of mixed-integer programming and reinforcement learning methods at a fraction of their computational cost."
 bib:
 ---
