@@ -9,7 +9,7 @@ dates: "2023 - present"
 # external project website
 link: https://www.caams.center/
 # image relative to /static/
-image: /images/2026_r3r_decentralized.png
+image: /images/drs-gatekeeper.gif
 # order on the /projects/ page (lower = first)
 weight: 1
 # principal investigator(s), shown separately from the team

@@ -1,0 +1,17 @@
+user.name=Haejoon Lee
+user.email=haejoonl@umich.edu
+core.repositoryformatversion=0
+core.filemode=true
+core.bare=false
+core.logallrefupdates=true
+remote.origin.url=git@github.com:dasc-lab/dasc-lab.github.io.git
+remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+branch.main.remote=origin
+branch.main.merge=refs/heads/main
+branch.main.vscode-merge-base=origin/main
+branch.test_joon.remote=origin
+branch.test_joon.merge=refs/heads/test_joon
+branch.test_joon.vscode-merge-base=origin/test_joon
+branch.add-2026-info.remote=origin
+branch.add-2026-info.merge=refs/heads/add-2026-info
+branch.add-2026-info.vscode-merge-base=origin/add-2026-info
