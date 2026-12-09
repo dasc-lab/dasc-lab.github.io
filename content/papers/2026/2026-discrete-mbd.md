@@ -13,7 +13,7 @@ authors:
 # give the main figure location, relative to /static/
 image: /images/2026-discrete-mbd.gif
 # specify the conference or journal that it was published in
-venue: "preprint"
+venue: "Under Review, 2026"
 # link to publisher site (optional)
 link: 
 # link to arxiv (optional)
